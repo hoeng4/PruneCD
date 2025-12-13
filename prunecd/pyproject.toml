@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prunecd"
+version = "0.0.0"
+description = "Self-Contrastive Decoding with Layer-Pruning"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+]
+dependencies = [
+    "accelerate", "sentencepiece",
+    "torch>=2.0.0", "transformers==4.49.0", "tokenizers", 
+    "datasets", "protobuf", "matplotlib", "seaborn",
+]
+
+[tool.setuptools.packages.find]
+include = ["prunecd*"]
+
+[tool.wheel]
+include = ["prunecd*"]

@@ -1,0 +1,442 @@
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]
+Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.28it/s]
+Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.11it/s]
+Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.11it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.40it/s]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.29it/s]
+Loaded Model: meta-llama/Llama-3.1-8B-Instruct
+Replacement complete.
+Dataloader(wikitext2) loaded.
+Phase 1 of 16
+[Block 1 (Original block 1) removed] Loss=53120.000, Current Min Loss=53120.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=21472.000, Current Min Loss=21472.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=20480.000, Current Min Loss=20480.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=20512.000, Current Min Loss=20480.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=20128.000, Current Min Loss=20128.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=19936.000, Current Min Loss=19936.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=20160.000, Current Min Loss=19936.000 / Layer 6
+[Block 8 (Original block 8) removed] Loss=19680.000, Current Min Loss=19680.000 / Layer 8
+[Block 9 (Original block 9) removed] Loss=19616.000, Current Min Loss=19616.000 / Layer 9
+[Block 10 (Original block 10) removed] Loss=19488.000, Current Min Loss=19488.000 / Layer 10
+[Block 11 (Original block 11) removed] Loss=19616.000, Current Min Loss=19488.000 / Layer 10
+[Block 12 (Original block 12) removed] Loss=19584.000, Current Min Loss=19488.000 / Layer 10
+[Block 13 (Original block 13) removed] Loss=19904.000, Current Min Loss=19488.000 / Layer 10
+[Block 14 (Original block 14) removed] Loss=19840.000, Current Min Loss=19488.000 / Layer 10
+[Block 15 (Original block 15) removed] Loss=19840.000, Current Min Loss=19488.000 / Layer 10
+[Block 16 (Original block 16) removed] Loss=20128.000, Current Min Loss=19488.000 / Layer 10
+[Block 17 (Original block 17) removed] Loss=19936.000, Current Min Loss=19488.000 / Layer 10
+[Block 18 (Original block 18) removed] Loss=19936.000, Current Min Loss=19488.000 / Layer 10
+[Block 19 (Original block 19) removed] Loss=19744.000, Current Min Loss=19488.000 / Layer 10
+[Block 20 (Original block 20) removed] Loss=19872.000, Current Min Loss=19488.000 / Layer 10
+[Block 21 (Original block 21) removed] Loss=19776.000, Current Min Loss=19488.000 / Layer 10
+[Block 22 (Original block 22) removed] Loss=19840.000, Current Min Loss=19488.000 / Layer 10
+[Block 23 (Original block 23) removed] Loss=19744.000, Current Min Loss=19488.000 / Layer 10
+[Block 24 (Original block 24) removed] Loss=19712.000, Current Min Loss=19488.000 / Layer 10
+[Block 25 (Original block 25) removed] Loss=19744.000, Current Min Loss=19488.000 / Layer 10
+[Block 26 (Original block 26) removed] Loss=19680.000, Current Min Loss=19488.000 / Layer 10
+[Block 27 (Original block 27) removed] Loss=20160.000, Current Min Loss=19488.000 / Layer 10
+[Block 28 (Original block 28) removed] Loss=20000.000, Current Min Loss=19488.000 / Layer 10
+[Block 29 (Original block 29) removed] Loss=20960.000, Current Min Loss=19488.000 / Layer 10
+[Block 30 (Original block 30) removed] Loss=21760.000, Current Min Loss=19488.000 / Layer 10
+Phase_time_elapsed (s): 35.94068098068237
+[SELECTED block 10 (Originally block 10)] Loss=19488.000
+Current Block Removal List: [10]
+Phase 2 of 16
+[Block 1 (Original block 1) removed] Loss=55360.000, Current Min Loss=55360.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=22240.000, Current Min Loss=22240.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=21152.000, Current Min Loss=21152.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=21344.000, Current Min Loss=21152.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=20928.000, Current Min Loss=20928.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=20768.000, Current Min Loss=20768.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=21312.000, Current Min Loss=20768.000 / Layer 6
+[Block 8 (Original block 8) removed] Loss=20416.000, Current Min Loss=20416.000 / Layer 8
+[Block 9 (Original block 9) removed] Loss=20672.000, Current Min Loss=20416.000 / Layer 8
+[Block 10 (Original block 11) removed] Loss=20416.000, Current Min Loss=20416.000 / Layer 8
+[Block 11 (Original block 12) removed] Loss=20416.000, Current Min Loss=20416.000 / Layer 8
+[Block 12 (Original block 13) removed] Loss=20736.000, Current Min Loss=20416.000 / Layer 8
+[Block 13 (Original block 14) removed] Loss=20608.000, Current Min Loss=20416.000 / Layer 8
+[Block 14 (Original block 15) removed] Loss=20480.000, Current Min Loss=20416.000 / Layer 8
+[Block 15 (Original block 16) removed] Loss=20640.000, Current Min Loss=20416.000 / Layer 8
+[Block 16 (Original block 17) removed] Loss=20480.000, Current Min Loss=20416.000 / Layer 8
+[Block 17 (Original block 18) removed] Loss=20448.000, Current Min Loss=20416.000 / Layer 8
+[Block 18 (Original block 19) removed] Loss=20192.000, Current Min Loss=20192.000 / Layer 19
+[Block 19 (Original block 20) removed] Loss=20384.000, Current Min Loss=20192.000 / Layer 19
+[Block 20 (Original block 21) removed] Loss=20288.000, Current Min Loss=20192.000 / Layer 19
+[Block 21 (Original block 22) removed] Loss=20320.000, Current Min Loss=20192.000 / Layer 19
+[Block 22 (Original block 23) removed] Loss=20224.000, Current Min Loss=20192.000 / Layer 19
+[Block 23 (Original block 24) removed] Loss=20224.000, Current Min Loss=20192.000 / Layer 19
+[Block 24 (Original block 25) removed] Loss=20192.000, Current Min Loss=20192.000 / Layer 19
+[Block 25 (Original block 26) removed] Loss=20160.000, Current Min Loss=20160.000 / Layer 26
+[Block 26 (Original block 27) removed] Loss=20608.000, Current Min Loss=20160.000 / Layer 26
+[Block 27 (Original block 28) removed] Loss=20480.000, Current Min Loss=20160.000 / Layer 26
+[Block 28 (Original block 29) removed] Loss=21440.000, Current Min Loss=20160.000 / Layer 26
+[Block 29 (Original block 30) removed] Loss=22336.000, Current Min Loss=20160.000 / Layer 26
+Phase_time_elapsed (s): 35.25316071510315
+[SELECTED block 25 (Originally block 26)] Loss=20160.000
+Current Block Removal List: [10, 26]
+Phase 3 of 16
+[Block 1 (Original block 1) removed] Loss=54720.000, Current Min Loss=54720.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=22976.000, Current Min Loss=22976.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=21760.000, Current Min Loss=21760.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=21952.000, Current Min Loss=21760.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=21568.000, Current Min Loss=21568.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=21408.000, Current Min Loss=21408.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=21952.000, Current Min Loss=21408.000 / Layer 6
+[Block 8 (Original block 8) removed] Loss=21056.000, Current Min Loss=21056.000 / Layer 8
+[Block 9 (Original block 9) removed] Loss=21280.000, Current Min Loss=21056.000 / Layer 8
+[Block 10 (Original block 11) removed] Loss=21056.000, Current Min Loss=21056.000 / Layer 8
+[Block 11 (Original block 12) removed] Loss=21088.000, Current Min Loss=21056.000 / Layer 8
+[Block 12 (Original block 13) removed] Loss=21344.000, Current Min Loss=21056.000 / Layer 8
+[Block 13 (Original block 14) removed] Loss=21440.000, Current Min Loss=21056.000 / Layer 8
+[Block 14 (Original block 15) removed] Loss=21184.000, Current Min Loss=21056.000 / Layer 8
+[Block 15 (Original block 16) removed] Loss=21344.000, Current Min Loss=21056.000 / Layer 8
+[Block 16 (Original block 17) removed] Loss=21216.000, Current Min Loss=21056.000 / Layer 8
+[Block 17 (Original block 18) removed] Loss=21184.000, Current Min Loss=21056.000 / Layer 8
+[Block 18 (Original block 19) removed] Loss=20928.000, Current Min Loss=20928.000 / Layer 19
+[Block 19 (Original block 20) removed] Loss=21152.000, Current Min Loss=20928.000 / Layer 19
+[Block 20 (Original block 21) removed] Loss=21056.000, Current Min Loss=20928.000 / Layer 19
+[Block 21 (Original block 22) removed] Loss=21056.000, Current Min Loss=20928.000 / Layer 19
+[Block 22 (Original block 23) removed] Loss=21056.000, Current Min Loss=20928.000 / Layer 19
+[Block 23 (Original block 24) removed] Loss=21312.000, Current Min Loss=20928.000 / Layer 19
+[Block 24 (Original block 25) removed] Loss=21024.000, Current Min Loss=20928.000 / Layer 19
+[Block 25 (Original block 27) removed] Loss=21632.000, Current Min Loss=20928.000 / Layer 19
+[Block 26 (Original block 28) removed] Loss=21408.000, Current Min Loss=20928.000 / Layer 19
+[Block 27 (Original block 29) removed] Loss=22624.000, Current Min Loss=20928.000 / Layer 19
+[Block 28 (Original block 30) removed] Loss=23360.000, Current Min Loss=20928.000 / Layer 19
+Phase_time_elapsed (s): 33.346747636795044
+[SELECTED block 18 (Originally block 19)] Loss=20928.000
+Current Block Removal List: [10, 26, 19]
+Phase 4 of 16
+[Block 1 (Original block 1) removed] Loss=55680.000, Current Min Loss=55680.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=23808.000, Current Min Loss=23808.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=22656.000, Current Min Loss=22656.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=22720.000, Current Min Loss=22656.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=22368.000, Current Min Loss=22368.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=22176.000, Current Min Loss=22176.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=22656.000, Current Min Loss=22176.000 / Layer 6
+[Block 8 (Original block 8) removed] Loss=21824.000, Current Min Loss=21824.000 / Layer 8
+[Block 9 (Original block 9) removed] Loss=22048.000, Current Min Loss=21824.000 / Layer 8
+[Block 10 (Original block 11) removed] Loss=21856.000, Current Min Loss=21824.000 / Layer 8
+[Block 11 (Original block 12) removed] Loss=21856.000, Current Min Loss=21824.000 / Layer 8
+[Block 12 (Original block 13) removed] Loss=22240.000, Current Min Loss=21824.000 / Layer 8
+[Block 13 (Original block 14) removed] Loss=22304.000, Current Min Loss=21824.000 / Layer 8
+[Block 14 (Original block 15) removed] Loss=22112.000, Current Min Loss=21824.000 / Layer 8
+[Block 15 (Original block 16) removed] Loss=22560.000, Current Min Loss=21824.000 / Layer 8
+[Block 16 (Original block 17) removed] Loss=22304.000, Current Min Loss=21824.000 / Layer 8
+[Block 17 (Original block 18) removed] Loss=22048.000, Current Min Loss=21824.000 / Layer 8
+[Block 18 (Original block 20) removed] Loss=22048.000, Current Min Loss=21824.000 / Layer 8
+[Block 19 (Original block 21) removed] Loss=22048.000, Current Min Loss=21824.000 / Layer 8
+[Block 20 (Original block 22) removed] Loss=21984.000, Current Min Loss=21824.000 / Layer 8
+[Block 21 (Original block 23) removed] Loss=21920.000, Current Min Loss=21824.000 / Layer 8
+[Block 22 (Original block 24) removed] Loss=22464.000, Current Min Loss=21824.000 / Layer 8
+[Block 23 (Original block 25) removed] Loss=21984.000, Current Min Loss=21824.000 / Layer 8
+[Block 24 (Original block 27) removed] Loss=22592.000, Current Min Loss=21824.000 / Layer 8
+[Block 25 (Original block 28) removed] Loss=22208.000, Current Min Loss=21824.000 / Layer 8
+[Block 26 (Original block 29) removed] Loss=23584.000, Current Min Loss=21824.000 / Layer 8
+[Block 27 (Original block 30) removed] Loss=24192.000, Current Min Loss=21824.000 / Layer 8
+Phase_time_elapsed (s): 33.12568235397339
+[SELECTED block 8 (Originally block 8)] Loss=21824.000
+Current Block Removal List: [10, 26, 19, 8]
+Phase 5 of 16
+[Block 1 (Original block 1) removed] Loss=61696.000, Current Min Loss=61696.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=26080.000, Current Min Loss=26080.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=23904.000, Current Min Loss=23904.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=24448.000, Current Min Loss=23904.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=23904.000, Current Min Loss=23904.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=23840.000, Current Min Loss=23840.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=23904.000, Current Min Loss=23840.000 / Layer 6
+[Block 8 (Original block 9) removed] Loss=23264.000, Current Min Loss=23264.000 / Layer 9
+[Block 9 (Original block 11) removed] Loss=22976.000, Current Min Loss=22976.000 / Layer 11
+[Block 10 (Original block 12) removed] Loss=23200.000, Current Min Loss=22976.000 / Layer 11
+[Block 11 (Original block 13) removed] Loss=23360.000, Current Min Loss=22976.000 / Layer 11
+[Block 12 (Original block 14) removed] Loss=23296.000, Current Min Loss=22976.000 / Layer 11
+[Block 13 (Original block 15) removed] Loss=23168.000, Current Min Loss=22976.000 / Layer 11
+[Block 14 (Original block 16) removed] Loss=23456.000, Current Min Loss=22976.000 / Layer 11
+[Block 15 (Original block 17) removed] Loss=23264.000, Current Min Loss=22976.000 / Layer 11
+[Block 16 (Original block 18) removed] Loss=22944.000, Current Min Loss=22944.000 / Layer 18
+[Block 17 (Original block 20) removed] Loss=22912.000, Current Min Loss=22912.000 / Layer 20
+[Block 18 (Original block 21) removed] Loss=22880.000, Current Min Loss=22880.000 / Layer 21
+[Block 19 (Original block 22) removed] Loss=22848.000, Current Min Loss=22848.000 / Layer 22
+[Block 20 (Original block 23) removed] Loss=22848.000, Current Min Loss=22848.000 / Layer 22
+[Block 21 (Original block 24) removed] Loss=23168.000, Current Min Loss=22848.000 / Layer 22
+[Block 22 (Original block 25) removed] Loss=22848.000, Current Min Loss=22848.000 / Layer 22
+[Block 23 (Original block 27) removed] Loss=23424.000, Current Min Loss=22848.000 / Layer 22
+[Block 24 (Original block 28) removed] Loss=23040.000, Current Min Loss=22848.000 / Layer 22
+[Block 25 (Original block 29) removed] Loss=24288.000, Current Min Loss=22848.000 / Layer 22
+[Block 26 (Original block 30) removed] Loss=24928.000, Current Min Loss=22848.000 / Layer 22
+Phase_time_elapsed (s): 29.627026081085205
+[SELECTED block 19 (Originally block 22)] Loss=22848.000
+Current Block Removal List: [10, 26, 19, 8, 22]
+Phase 6 of 16
+[Block 1 (Original block 1) removed] Loss=62976.000, Current Min Loss=62976.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=27008.000, Current Min Loss=27008.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=24864.000, Current Min Loss=24864.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=25600.000, Current Min Loss=24864.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=25024.000, Current Min Loss=24864.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=24992.000, Current Min Loss=24864.000 / Layer 3
+[Block 7 (Original block 7) removed] Loss=24992.000, Current Min Loss=24864.000 / Layer 3
+[Block 8 (Original block 9) removed] Loss=24320.000, Current Min Loss=24320.000 / Layer 9
+[Block 9 (Original block 11) removed] Loss=24064.000, Current Min Loss=24064.000 / Layer 11
+[Block 10 (Original block 12) removed] Loss=24256.000, Current Min Loss=24064.000 / Layer 11
+[Block 11 (Original block 13) removed] Loss=24512.000, Current Min Loss=24064.000 / Layer 11
+[Block 12 (Original block 14) removed] Loss=24480.000, Current Min Loss=24064.000 / Layer 11
+[Block 13 (Original block 15) removed] Loss=24352.000, Current Min Loss=24064.000 / Layer 11
+[Block 14 (Original block 16) removed] Loss=24576.000, Current Min Loss=24064.000 / Layer 11
+[Block 15 (Original block 17) removed] Loss=24480.000, Current Min Loss=24064.000 / Layer 11
+[Block 16 (Original block 18) removed] Loss=24224.000, Current Min Loss=24064.000 / Layer 11
+[Block 17 (Original block 20) removed] Loss=24192.000, Current Min Loss=24064.000 / Layer 11
+[Block 18 (Original block 21) removed] Loss=24096.000, Current Min Loss=24064.000 / Layer 11
+[Block 19 (Original block 23) removed] Loss=24064.000, Current Min Loss=24064.000 / Layer 11
+[Block 20 (Original block 24) removed] Loss=24288.000, Current Min Loss=24064.000 / Layer 11
+[Block 21 (Original block 25) removed] Loss=24128.000, Current Min Loss=24064.000 / Layer 11
+[Block 22 (Original block 27) removed] Loss=24672.000, Current Min Loss=24064.000 / Layer 11
+[Block 23 (Original block 28) removed] Loss=24096.000, Current Min Loss=24064.000 / Layer 11
+[Block 24 (Original block 29) removed] Loss=25152.000, Current Min Loss=24064.000 / Layer 11
+[Block 25 (Original block 30) removed] Loss=26176.000, Current Min Loss=24064.000 / Layer 11
+Phase_time_elapsed (s): 27.171148538589478
+[SELECTED block 9 (Originally block 11)] Loss=24064.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11]
+Phase 7 of 16
+[Block 1 (Original block 1) removed] Loss=69504.000, Current Min Loss=69504.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=28480.000, Current Min Loss=28480.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=26400.000, Current Min Loss=26400.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=26912.000, Current Min Loss=26400.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=26368.000, Current Min Loss=26368.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=26496.000, Current Min Loss=26368.000 / Layer 5
+[Block 7 (Original block 7) removed] Loss=26496.000, Current Min Loss=26368.000 / Layer 5
+[Block 8 (Original block 9) removed] Loss=25440.000, Current Min Loss=25440.000 / Layer 9
+[Block 9 (Original block 12) removed] Loss=25088.000, Current Min Loss=25088.000 / Layer 12
+[Block 10 (Original block 13) removed] Loss=26848.000, Current Min Loss=25088.000 / Layer 12
+[Block 11 (Original block 14) removed] Loss=26720.000, Current Min Loss=25088.000 / Layer 12
+[Block 12 (Original block 15) removed] Loss=26080.000, Current Min Loss=25088.000 / Layer 12
+[Block 13 (Original block 16) removed] Loss=26016.000, Current Min Loss=25088.000 / Layer 12
+[Block 14 (Original block 17) removed] Loss=25984.000, Current Min Loss=25088.000 / Layer 12
+[Block 15 (Original block 18) removed] Loss=25664.000, Current Min Loss=25088.000 / Layer 12
+[Block 16 (Original block 20) removed] Loss=25568.000, Current Min Loss=25088.000 / Layer 12
+[Block 17 (Original block 21) removed] Loss=25504.000, Current Min Loss=25088.000 / Layer 12
+[Block 18 (Original block 23) removed] Loss=25312.000, Current Min Loss=25088.000 / Layer 12
+[Block 19 (Original block 24) removed] Loss=25504.000, Current Min Loss=25088.000 / Layer 12
+[Block 20 (Original block 25) removed] Loss=25408.000, Current Min Loss=25088.000 / Layer 12
+[Block 21 (Original block 27) removed] Loss=26176.000, Current Min Loss=25088.000 / Layer 12
+[Block 22 (Original block 28) removed] Loss=25280.000, Current Min Loss=25088.000 / Layer 12
+[Block 23 (Original block 29) removed] Loss=26400.000, Current Min Loss=25088.000 / Layer 12
+[Block 24 (Original block 30) removed] Loss=27648.000, Current Min Loss=25088.000 / Layer 12
+Phase_time_elapsed (s): 25.41264796257019
+[SELECTED block 9 (Originally block 12)] Loss=25088.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12]
+Phase 8 of 16
+[Block 1 (Original block 1) removed] Loss=73344.000, Current Min Loss=73344.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=30464.000, Current Min Loss=30464.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=27904.000, Current Min Loss=27904.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=29056.000, Current Min Loss=27904.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=27648.000, Current Min Loss=27648.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=28096.000, Current Min Loss=27648.000 / Layer 5
+[Block 7 (Original block 7) removed] Loss=27936.000, Current Min Loss=27648.000 / Layer 5
+[Block 8 (Original block 9) removed] Loss=26144.000, Current Min Loss=26144.000 / Layer 9
+[Block 9 (Original block 13) removed] Loss=27648.000, Current Min Loss=26144.000 / Layer 9
+[Block 10 (Original block 14) removed] Loss=27328.000, Current Min Loss=26144.000 / Layer 9
+[Block 11 (Original block 15) removed] Loss=27424.000, Current Min Loss=26144.000 / Layer 9
+[Block 12 (Original block 16) removed] Loss=27328.000, Current Min Loss=26144.000 / Layer 9
+[Block 13 (Original block 17) removed] Loss=27392.000, Current Min Loss=26144.000 / Layer 9
+[Block 14 (Original block 18) removed] Loss=26816.000, Current Min Loss=26144.000 / Layer 9
+[Block 15 (Original block 20) removed] Loss=26592.000, Current Min Loss=26144.000 / Layer 9
+[Block 16 (Original block 21) removed] Loss=26624.000, Current Min Loss=26144.000 / Layer 9
+[Block 17 (Original block 23) removed] Loss=26336.000, Current Min Loss=26144.000 / Layer 9
+[Block 18 (Original block 24) removed] Loss=26496.000, Current Min Loss=26144.000 / Layer 9
+[Block 19 (Original block 25) removed] Loss=26720.000, Current Min Loss=26144.000 / Layer 9
+[Block 20 (Original block 27) removed] Loss=26752.000, Current Min Loss=26144.000 / Layer 9
+[Block 21 (Original block 28) removed] Loss=26112.000, Current Min Loss=26112.000 / Layer 28
+[Block 22 (Original block 29) removed] Loss=27328.000, Current Min Loss=26112.000 / Layer 28
+[Block 23 (Original block 30) removed] Loss=29184.000, Current Min Loss=26112.000 / Layer 28
+Phase_time_elapsed (s): 23.28836750984192
+[SELECTED block 21 (Originally block 28)] Loss=26112.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28]
+Phase 9 of 16
+[Block 1 (Original block 1) removed] Loss=74752.000, Current Min Loss=74752.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=31232.000, Current Min Loss=31232.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=28704.000, Current Min Loss=28704.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=29824.000, Current Min Loss=28704.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=28544.000, Current Min Loss=28544.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=28928.000, Current Min Loss=28544.000 / Layer 5
+[Block 7 (Original block 7) removed] Loss=28704.000, Current Min Loss=28544.000 / Layer 5
+[Block 8 (Original block 9) removed] Loss=27136.000, Current Min Loss=27136.000 / Layer 9
+[Block 9 (Original block 13) removed] Loss=28640.000, Current Min Loss=27136.000 / Layer 9
+[Block 10 (Original block 14) removed] Loss=28416.000, Current Min Loss=27136.000 / Layer 9
+[Block 11 (Original block 15) removed] Loss=28800.000, Current Min Loss=27136.000 / Layer 9
+[Block 12 (Original block 16) removed] Loss=28608.000, Current Min Loss=27136.000 / Layer 9
+[Block 13 (Original block 17) removed] Loss=28352.000, Current Min Loss=27136.000 / Layer 9
+[Block 14 (Original block 18) removed] Loss=27936.000, Current Min Loss=27136.000 / Layer 9
+[Block 15 (Original block 20) removed] Loss=27680.000, Current Min Loss=27136.000 / Layer 9
+[Block 16 (Original block 21) removed] Loss=27904.000, Current Min Loss=27136.000 / Layer 9
+[Block 17 (Original block 23) removed] Loss=27520.000, Current Min Loss=27136.000 / Layer 9
+[Block 18 (Original block 24) removed] Loss=28640.000, Current Min Loss=27136.000 / Layer 9
+[Block 19 (Original block 25) removed] Loss=28032.000, Current Min Loss=27136.000 / Layer 9
+[Block 20 (Original block 27) removed] Loss=30560.000, Current Min Loss=27136.000 / Layer 9
+[Block 21 (Original block 29) removed] Loss=29664.000, Current Min Loss=27136.000 / Layer 9
+[Block 22 (Original block 30) removed] Loss=32864.000, Current Min Loss=27136.000 / Layer 9
+Phase_time_elapsed (s): 21.735573530197144
+[SELECTED block 8 (Originally block 9)] Loss=27136.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9]
+Phase 10 of 16
+[Block 1 (Original block 1) removed] Loss=75648.000, Current Min Loss=75648.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=33504.000, Current Min Loss=33504.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=30624.000, Current Min Loss=30624.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=31840.000, Current Min Loss=30624.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=30272.000, Current Min Loss=30272.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=30176.000, Current Min Loss=30176.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=28736.000, Current Min Loss=28736.000 / Layer 7
+[Block 8 (Original block 13) removed] Loss=29472.000, Current Min Loss=28736.000 / Layer 7
+[Block 9 (Original block 14) removed] Loss=29088.000, Current Min Loss=28736.000 / Layer 7
+[Block 10 (Original block 15) removed] Loss=29760.000, Current Min Loss=28736.000 / Layer 7
+[Block 11 (Original block 16) removed] Loss=30016.000, Current Min Loss=28736.000 / Layer 7
+[Block 12 (Original block 17) removed] Loss=29728.000, Current Min Loss=28736.000 / Layer 7
+[Block 13 (Original block 18) removed] Loss=28992.000, Current Min Loss=28736.000 / Layer 7
+[Block 14 (Original block 20) removed] Loss=28704.000, Current Min Loss=28704.000 / Layer 20
+[Block 15 (Original block 21) removed] Loss=29120.000, Current Min Loss=28704.000 / Layer 20
+[Block 16 (Original block 23) removed] Loss=28544.000, Current Min Loss=28544.000 / Layer 23
+[Block 17 (Original block 24) removed] Loss=29184.000, Current Min Loss=28544.000 / Layer 23
+[Block 18 (Original block 25) removed] Loss=29440.000, Current Min Loss=28544.000 / Layer 23
+[Block 19 (Original block 27) removed] Loss=31680.000, Current Min Loss=28544.000 / Layer 23
+[Block 20 (Original block 29) removed] Loss=30560.000, Current Min Loss=28544.000 / Layer 23
+[Block 21 (Original block 30) removed] Loss=34304.000, Current Min Loss=28544.000 / Layer 23
+Phase_time_elapsed (s): 19.40190076828003
+[SELECTED block 16 (Originally block 23)] Loss=28544.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23]
+Phase 11 of 16
+[Block 1 (Original block 1) removed] Loss=75136.000, Current Min Loss=75136.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=34944.000, Current Min Loss=34944.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=31904.000, Current Min Loss=31904.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=33312.000, Current Min Loss=31904.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=31616.000, Current Min Loss=31616.000 / Layer 5
+[Block 6 (Original block 6) removed] Loss=31552.000, Current Min Loss=31552.000 / Layer 6
+[Block 7 (Original block 7) removed] Loss=30080.000, Current Min Loss=30080.000 / Layer 7
+[Block 8 (Original block 13) removed] Loss=30880.000, Current Min Loss=30080.000 / Layer 7
+[Block 9 (Original block 14) removed] Loss=30560.000, Current Min Loss=30080.000 / Layer 7
+[Block 10 (Original block 15) removed] Loss=31360.000, Current Min Loss=30080.000 / Layer 7
+[Block 11 (Original block 16) removed] Loss=31488.000, Current Min Loss=30080.000 / Layer 7
+[Block 12 (Original block 17) removed] Loss=31456.000, Current Min Loss=30080.000 / Layer 7
+[Block 13 (Original block 18) removed] Loss=30624.000, Current Min Loss=30080.000 / Layer 7
+[Block 14 (Original block 20) removed] Loss=30560.000, Current Min Loss=30080.000 / Layer 7
+[Block 15 (Original block 21) removed] Loss=30720.000, Current Min Loss=30080.000 / Layer 7
+[Block 16 (Original block 24) removed] Loss=31648.000, Current Min Loss=30080.000 / Layer 7
+[Block 17 (Original block 25) removed] Loss=31232.000, Current Min Loss=30080.000 / Layer 7
+[Block 18 (Original block 27) removed] Loss=34176.000, Current Min Loss=30080.000 / Layer 7
+[Block 19 (Original block 29) removed] Loss=32192.000, Current Min Loss=30080.000 / Layer 7
+[Block 20 (Original block 30) removed] Loss=36352.000, Current Min Loss=30080.000 / Layer 7
+Phase_time_elapsed (s): 17.800087451934814
+[SELECTED block 7 (Originally block 7)] Loss=30080.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7]
+Phase 12 of 16
+[Block 1 (Original block 1) removed] Loss=73856.000, Current Min Loss=73856.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=37312.000, Current Min Loss=37312.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=34368.000, Current Min Loss=34368.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=35840.000, Current Min Loss=34368.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=36928.000, Current Min Loss=34368.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=33856.000, Current Min Loss=33856.000 / Layer 6
+[Block 7 (Original block 13) removed] Loss=33312.000, Current Min Loss=33312.000 / Layer 13
+[Block 8 (Original block 14) removed] Loss=31616.000, Current Min Loss=31616.000 / Layer 14
+[Block 9 (Original block 15) removed] Loss=33024.000, Current Min Loss=31616.000 / Layer 14
+[Block 10 (Original block 16) removed] Loss=33568.000, Current Min Loss=31616.000 / Layer 14
+[Block 11 (Original block 17) removed] Loss=33856.000, Current Min Loss=31616.000 / Layer 14
+[Block 12 (Original block 18) removed] Loss=32128.000, Current Min Loss=31616.000 / Layer 14
+[Block 13 (Original block 20) removed] Loss=32064.000, Current Min Loss=31616.000 / Layer 14
+[Block 14 (Original block 21) removed] Loss=32544.000, Current Min Loss=31616.000 / Layer 14
+[Block 15 (Original block 24) removed] Loss=32512.000, Current Min Loss=31616.000 / Layer 14
+[Block 16 (Original block 25) removed] Loss=33312.000, Current Min Loss=31616.000 / Layer 14
+[Block 17 (Original block 27) removed] Loss=35776.000, Current Min Loss=31616.000 / Layer 14
+[Block 18 (Original block 29) removed] Loss=33696.000, Current Min Loss=31616.000 / Layer 14
+[Block 19 (Original block 30) removed] Loss=38656.000, Current Min Loss=31616.000 / Layer 14
+Phase_time_elapsed (s): 16.35197615623474
+[SELECTED block 8 (Originally block 14)] Loss=31616.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14]
+Phase 13 of 16
+[Block 1 (Original block 1) removed] Loss=80000.000, Current Min Loss=80000.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=41536.000, Current Min Loss=41536.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=37568.000, Current Min Loss=37568.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=38336.000, Current Min Loss=37568.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=38656.000, Current Min Loss=37568.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=35328.000, Current Min Loss=35328.000 / Layer 6
+[Block 7 (Original block 13) removed] Loss=36160.000, Current Min Loss=35328.000 / Layer 6
+[Block 8 (Original block 15) removed] Loss=37760.000, Current Min Loss=35328.000 / Layer 6
+[Block 9 (Original block 16) removed] Loss=37504.000, Current Min Loss=35328.000 / Layer 6
+[Block 10 (Original block 17) removed] Loss=36544.000, Current Min Loss=35328.000 / Layer 6
+[Block 11 (Original block 18) removed] Loss=34752.000, Current Min Loss=34752.000 / Layer 18
+[Block 12 (Original block 20) removed] Loss=33920.000, Current Min Loss=33920.000 / Layer 20
+[Block 13 (Original block 21) removed] Loss=34816.000, Current Min Loss=33920.000 / Layer 20
+[Block 14 (Original block 24) removed] Loss=34688.000, Current Min Loss=33920.000 / Layer 20
+[Block 15 (Original block 25) removed] Loss=35904.000, Current Min Loss=33920.000 / Layer 20
+[Block 16 (Original block 27) removed] Loss=40384.000, Current Min Loss=33920.000 / Layer 20
+[Block 17 (Original block 29) removed] Loss=36800.000, Current Min Loss=33920.000 / Layer 20
+[Block 18 (Original block 30) removed] Loss=40704.000, Current Min Loss=33920.000 / Layer 20
+Phase_time_elapsed (s): 15.568921327590942
+[SELECTED block 12 (Originally block 20)] Loss=33920.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14, 20]
+Phase 14 of 16
+[Block 1 (Original block 1) removed] Loss=83072.000, Current Min Loss=83072.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=43712.000, Current Min Loss=43712.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=39744.000, Current Min Loss=39744.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=40320.000, Current Min Loss=39744.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=40896.000, Current Min Loss=39744.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=37376.000, Current Min Loss=37376.000 / Layer 6
+[Block 7 (Original block 13) removed] Loss=38656.000, Current Min Loss=37376.000 / Layer 6
+[Block 8 (Original block 15) removed] Loss=40576.000, Current Min Loss=37376.000 / Layer 6
+[Block 9 (Original block 16) removed] Loss=40768.000, Current Min Loss=37376.000 / Layer 6
+[Block 10 (Original block 17) removed] Loss=38848.000, Current Min Loss=37376.000 / Layer 6
+[Block 11 (Original block 18) removed] Loss=37568.000, Current Min Loss=37376.000 / Layer 6
+[Block 12 (Original block 21) removed] Loss=37056.000, Current Min Loss=37056.000 / Layer 21
+[Block 13 (Original block 24) removed] Loss=37824.000, Current Min Loss=37056.000 / Layer 21
+[Block 14 (Original block 25) removed] Loss=37632.000, Current Min Loss=37056.000 / Layer 21
+[Block 15 (Original block 27) removed] Loss=43136.000, Current Min Loss=37056.000 / Layer 21
+[Block 16 (Original block 29) removed] Loss=46144.000, Current Min Loss=37056.000 / Layer 21
+[Block 17 (Original block 30) removed] Loss=42816.000, Current Min Loss=37056.000 / Layer 21
+Phase_time_elapsed (s): 13.401684522628784
+[SELECTED block 12 (Originally block 21)] Loss=37056.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14, 20, 21]
+Phase 15 of 16
+[Block 1 (Original block 1) removed] Loss=81664.000, Current Min Loss=81664.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=47744.000, Current Min Loss=47744.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=43072.000, Current Min Loss=43072.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=43584.000, Current Min Loss=43072.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=44608.000, Current Min Loss=43072.000 / Layer 3
+[Block 6 (Original block 6) removed] Loss=40896.000, Current Min Loss=40896.000 / Layer 6
+[Block 7 (Original block 13) removed] Loss=42112.000, Current Min Loss=40896.000 / Layer 6
+[Block 8 (Original block 15) removed] Loss=44416.000, Current Min Loss=40896.000 / Layer 6
+[Block 9 (Original block 16) removed] Loss=44224.000, Current Min Loss=40896.000 / Layer 6
+[Block 10 (Original block 17) removed] Loss=44032.000, Current Min Loss=40896.000 / Layer 6
+[Block 11 (Original block 18) removed] Loss=41216.000, Current Min Loss=40896.000 / Layer 6
+[Block 12 (Original block 24) removed] Loss=42304.000, Current Min Loss=40896.000 / Layer 6
+[Block 13 (Original block 25) removed] Loss=41280.000, Current Min Loss=40896.000 / Layer 6
+[Block 14 (Original block 27) removed] Loss=48768.000, Current Min Loss=40896.000 / Layer 6
+[Block 15 (Original block 29) removed] Loss=55104.000, Current Min Loss=40896.000 / Layer 6
+[Block 16 (Original block 30) removed] Loss=46464.000, Current Min Loss=40896.000 / Layer 6
+Phase_time_elapsed (s): 12.779356241226196
+[SELECTED block 6 (Originally block 6)] Loss=40896.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14, 20, 21, 6]
+Phase 16 of 16
+[Block 1 (Original block 1) removed] Loss=81280.000, Current Min Loss=81280.000 / Layer 1
+[Block 2 (Original block 2) removed] Loss=53120.000, Current Min Loss=53120.000 / Layer 2
+[Block 3 (Original block 3) removed] Loss=48064.000, Current Min Loss=48064.000 / Layer 3
+[Block 4 (Original block 4) removed] Loss=48576.000, Current Min Loss=48064.000 / Layer 3
+[Block 5 (Original block 5) removed] Loss=48512.000, Current Min Loss=48064.000 / Layer 3
+[Block 6 (Original block 13) removed] Loss=46464.000, Current Min Loss=46464.000 / Layer 13
+[Block 7 (Original block 15) removed] Loss=49280.000, Current Min Loss=46464.000 / Layer 13
+[Block 8 (Original block 16) removed] Loss=49344.000, Current Min Loss=46464.000 / Layer 13
+[Block 9 (Original block 17) removed] Loss=48640.000, Current Min Loss=46464.000 / Layer 13
+[Block 10 (Original block 18) removed] Loss=45952.000, Current Min Loss=45952.000 / Layer 18
+[Block 11 (Original block 24) removed] Loss=45632.000, Current Min Loss=45632.000 / Layer 24
+[Block 12 (Original block 25) removed] Loss=45568.000, Current Min Loss=45568.000 / Layer 25
+[Block 13 (Original block 27) removed] Loss=52224.000, Current Min Loss=45568.000 / Layer 25
+[Block 14 (Original block 29) removed] Loss=56256.000, Current Min Loss=45568.000 / Layer 25
+[Block 15 (Original block 30) removed] Loss=49920.000, Current Min Loss=45568.000 / Layer 25
+Phase_time_elapsed (s): 10.557367086410522
+[SELECTED block 12 (Originally block 25)] Loss=45568.000
+Current Block Removal List: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14, 20, 21, 6, 25]
+Time_Elapsed: 370.77358388900757
+Model Name: meta-llama/Llama-3.1-8B-Instruct
+# Total Blocks: 32
+# Remove Blocks: 16
+Dataset: wikitext2
+Seed: 0
+Barriers: early 1 / latter 1
+Block Removal Order: [10, 26, 19, 8, 22, 11, 12, 28, 9, 23, 7, 14, 20, 21, 6, 25]
